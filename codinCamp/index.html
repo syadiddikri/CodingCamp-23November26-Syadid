@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body id="body">
+    <header id="header">
+        <h1>
+            Expense & Budget Tracker
+        </h1>
+        <button class="header-button">
+            Change Mode
+        </button>
+    </header>
+
+    <main id="main">
+        <section id="main-overview">
+            <div class="balance">
+                <label for="">Total Balance</label>
+                <h2>AMOUNT</h2>
+            </div>
+
+            <div class="expense">
+                <label for="">Total Expense</label>
+                <h2>AMOUNT</h2>
+            </div>
+
+        </section>
+        <section id="main-section">
+            <div class="main-input">
+                <section id="input-section">
+                    <h2> Add Expense </h2>
+                    <div id="item-input">
+                        <label for="item">Item</label>
+                        <input type="text">
+                    </div>
+
+                    <div id="amount-input">
+                        <label for="amount">Amount</label>
+                        <input type="number">
+                    </div>
+
+                    <div id="category-input">
+                        <label for="category">Category</label>
+                        <select name="" id="select-category">
+                            <option value="" disabled selected>
+                                Select Category
+                            </option>
+                            <option value="fun">Fun</option>
+                            <option value="food">Food</option>
+                            <option value="transpot">Transport</option>
+                        </select>
+                    </div>
+
+                    <div id="button-input">
+                        <button class="button-input" type="submit">Submit</button>
+                    </div>
+
+                </section>
+            </div>
+
+            <div class="main-history">
+                <section id="history-section">
+                    <h2> History </h2>
+                    <div id="history-container">
+                        <div id="history-info">
+                            <h3> Nama Barang </h3>
+                            <span> Fun </span>
+                            <p>Rp.5000</p>
+                        </div>
+
+                        <div id="history-action">
+                            <button>
+                                Delete
+                            </button>
+                        </div>
+                    </div>
+
+
+                </section>
+            </div>
+
+        </section>
+
+        <section id="statistic">
+            <div class="main-statistic">
+                <section id="statistic-section">
+                    <h2> Statistic</h2>
+                </section>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+
+
+</html>
